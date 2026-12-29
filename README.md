@@ -6,8 +6,8 @@ A modern, responsive two-page food ordering website built with **React**, **Reac
 
 | Route | Page | Owner | Branch |
 | --- | --- | --- | --- |
-| `/` | Food Menu | Developer 1 | `feature/menu-page` |
-| `/cart` | Cart & Checkout | Developer 2 | `feature/cart-page` |
+| `/` | Food Menu | Ibrahim Sharif Abubakar | `feature/menu-page` |
+| `/cart` | Cart & Checkout | Abubakar Shu'aibu | `feature/cart-page` |
 
 ## Shared State (`src/context/CartContext.jsx`)
 
